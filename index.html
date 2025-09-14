@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS & JavaScript Animation</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- ASSIGNMENT: CSS & JavaScript Animations  -->
+   
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <h1 class="main-title">🎨 Animation Playground</h1>
+            <p class="subtitle">CSS3 Animations + JavaScript Functions in Perfect Harmony</p>
+            <div class="counter-display">
+                <p>Animation Count: <span id="animation-counter">0</span></p>
+            </div>
+        </header>
+
+        
+        <!-- PART 1: CSS3 TRANSITIONS & ANIMATIONS    -->
+        
+        <section class="section">
+            <h2 class="section-title">Part 1: CSS3 Transitions & Animations</h2>
+            
+            <!-- Hover Effect Buttons -->
+            <div class="button-grid">
+                <button class="hover-button hover-button--green" onclick="incrementCounter()">
+                    <span class="button-icon">▶️</span>
+                    <span class="button-text">Play</span>
+                </button>
+                <button class="hover-button hover-button--red" onclick="incrementCounter()">
+                    <span class="button-icon">⏸️</span>
+                    <span class="button-text">Pause</span>
+                </button>
+                <button class="hover-button hover-button--purple" onclick="incrementCounter()">
+                    <span class="button-icon">✨</span>
+                    <span class="button-text">Magic</span>
+                </button>
+                <button class="hover-button hover-button--pink" onclick="incrementCounter()">
+                    <span class="button-icon">❤️</span>
+                    <span class="button-text">Love</span>
+                </button>
+            </div>
+
+            <!-- Continuous Keyframe Animations -->
+            <div class="animation-showcase">
+                <div class="animated-shape shape-bounce" id="bouncing-ball"></div>
+                <div class="animated-shape shape-pulse" id="pulsing-circle"></div>
+                <div class="animated-shape shape-spin" id="spinning-square"></div>
+                <div class="animated-shape shape-float" id="floating-diamond"></div>
+            </div>
+        </section>
+
+        
+        <!-- PART 2: JAVASCRIPT FUNCTIONS             -->
+        
+        <section class="section">
+            <h2 class="section-title">Part 2: JavaScript Functions & Scope</h2>
+            
+            <div class="function-demo-grid">
+                <!-- Function Controls -->
+                <div class="demo-card">
+                    <h3 class="card-title">Function Controls</h3>
+                    <div class="button-stack">
+                        <button class="control-button control-button--blue" onclick="changeBackgroundColor()">
+                            Change Background (Global Scope)
+                        </button>
+                        <button class="control-button control-button--purple" onclick="generateAndApplyRandomColor()">
+                            Generate Random Color (Local Scope)
+                        </button>
+                        <button class="control-button control-button--orange" onclick="demonstrateParameters()">
+                            Calculate Animation Delay
+                        </button>
+                        <button class="control-button control-button--red" onclick="resetAllAnimations()">
+                            Reset All Animations
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Scope Demonstration -->
+                <div class="demo-card">
+                    <h3 class="card-title">Scope Examples</h3>
+                    <div class="scope-info">
+                        <p><strong>Global Speed:</strong> <span id="global-speed">2</span>s</p>
+                        <p><strong>Current Theme:</strong> <span id="current-theme">1</span>/5</p>
+                        <p><strong>Last Delay Calculated:</strong> <span id="calculated-delay">0.6s</span></p>
+                        <p><strong>Random Color Generated:</strong></p>
+                        <div class="color-preview" id="color-preview"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <!-- PART 3: CSS + JAVASCRIPT COMBINED        -->
+        
+        <section class="section">
+            <h2 class="section-title">Part 3: CSS + JavaScript Combined</h2>
+            
+            <div class="combined-demo-grid">
+                <!-- Interactive Card Flip -->
+                <div class="demo-card">
+                    <h3 class="card-title">Interactive Card Flip</h3>
+                    <div class="card-flip-container">
+                        <div class="flip-card" id="flip-card">
+                            <div class="flip-card-front">
+                                <div class="card-content">
+                                    <span class="card-icon">⭐</span>
+                                    <p>Front Side</p>
+                                </div>
+                            </div>
+                            <div class="flip-card-back">
+                                <div class="card-content">
+                                    <span class="card-icon">⚡</span>
+                                    <p>Back Side</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="control-button control-button--yellow" onclick="flipCard()">
+                            Flip Card
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Animation Control -->
+                <div class="demo-card">
+                    <h3 class="card-title">Animation Control</h3>
+                    <button class="control-button control-button--indigo" onclick="toggleAnimations()">
+                        <span id="toggle-text">Pause</span> Animations
+                    </button>
+                    <div class="spinner-container">
+                        <div class="spinner" id="control-spinner"></div>
+                    </div>
+                </div>
+
+                <!-- Modal System -->
+                <div class="demo-card">
+                    <h3 class="card-title">Modal System</h3>
+                    <button class="control-button control-button--pink" onclick="toggleModal()">
+                        <span id="modal-button-text">Open</span> Modal
+                    </button>
+                    <p class="card-description">
+                        Demonstrates slide-in/fade-out animations
+                    </p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Modal Overlay -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal-content" id="modal-content">
+            <h3 class="modal-title">Animated Modal</h3>
+            <p class="modal-text">
+                This modal demonstrates the combination of CSS animations with JavaScript event handling. 
+                The background fades in while the modal slides up from the bottom.
+            </p>
+            <div class="modal-buttons">
+                <button class="control-button control-button--green" onclick="triggerPulseAnimation('modal-content')">
+                    Trigger Pulse
+                </button>
+                <button class="control-button control-button--gray" onclick="toggleModal()">
+                    Close
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
